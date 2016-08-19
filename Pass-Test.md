@@ -1,0 +1,8 @@
+# # Pass
+
+    
+    function a()
+    {
+    }
+    
+``Code``
